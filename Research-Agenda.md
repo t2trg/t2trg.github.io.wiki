@@ -13,6 +13,8 @@ In general, we like to touch the following aspects:
 
 # Modeling data and interaction
 
+See https://github.com/t2trg/wishi/blob/master/slides/wishi-modeling-mjk-20190612.pdf
+
 # REST-based hypermedia
 
 An overall overview is provided by:
