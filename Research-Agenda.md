@@ -15,6 +15,16 @@ In general, we like to touch the following aspects:
 
 # REST-based hypermedia
 
+An overall overview is provided by:
+<https://github.com/t2trg/2017-07-wishi/blob/master/submissions/27-Hypermedia-for-Long-Term-Semantic-Interoperability.txt>
+
+Next steps: write up results from, e.g.
+
+* the 2018/2019 IoT hypermedia teleconference calls
+* the 2019-04-02/-03 Munich WoT/CoRE/RG editors team meeting
+   * Hypermedia for IoT, Thing Descriptions, CoRAL, RDF...
+   * resource model view vs. link model view
+
 # Connectivity for IoT
 
 # In-network and edge computing
