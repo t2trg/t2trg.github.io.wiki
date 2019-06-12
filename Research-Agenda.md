@@ -29,6 +29,33 @@ Next steps: write up results from, e.g.
 
 # In-network and edge computing
 
+(Contribution by Matthias Kovatsch)
+
+Roughly, Edge Computing denotes computing concepts and strategies that are placed close to devices that produce data or require control commands. The edge resembles the first hop from application devices toward more processing power, storage capabilities, etc. ultimately ending in the cloud; a multi-tier architecture of such compute layers is often referred to as fog computing. Edge Computing aims at dynamic, scalable, and easy to manage solutions, and hence also adopts solutions from data centers and carrier networks.
+
+* Research questions
+  * Ad-hoc application patterns (e.g., storage near me, GPU near me, etc.)
+  * Discovery mechanism for application devices finding edge computing nodes
+  * Negotiation mechanisms to select appropriate edge computing nodes
+  * Trust and attestation
+  * Identify natural edge computing nodes in different application domains (e.g., home router, industrial switches, NFV hosts, ...)
+  * Differences and commonalities across application domains
+
+* existing documents to refer to
+  * https://tools.ietf.org/html/draft-hong-iot-edge-computing-02
+  * https://tools.ietf.org/html/draft-nordmark-t2trg-computing-edge-00
+  * https://datatracker.ietf.org/meeting/100/materials/slides-100-t2trg-iot-edge-computing-survey-and-gap-analysis-00
+
+* existing groups, venues out there to involve
+  * COINRG
+  * IIC - Edge Computing Task Force
+  * ETSI Multi-Access Edge Computing, MEC
+  * EdgeX Foundry
+
+* Next steps for RG
+  * Pull in and improve draft-hong-iot-edge-computing
+  * Possible split out domain-specific research topics in their own drafts (e.g., consumer, industrial, carrier networks)
+
 
 # Security
 
