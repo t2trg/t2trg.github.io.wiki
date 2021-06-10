@@ -1,4 +1,4 @@
-This wiki page is an experiment to collect pointers to job opportunities related to the topics of the Thing-to-Thing Research Group (T2TRG). To stay up to date with changes here you can "watch" this page (see the option at the top-right corner of the page). For new job postings, please use the [template](#Template) and remove the posts when they are no longer open.
+This wiki page is an experiment to collect pointers to job opportunities related to the topics of the Thing-to-Thing Research Group (T2TRG).  For new job postings, please use the [template](#Template) and remove the posts when they are no longer open.
 
 ## Open positions
 
